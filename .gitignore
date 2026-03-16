@@ -1,0 +1,39 @@
+# Bağımlılıklar
+node_modules/
+
+# Ortam değişkenleri
+.env
+.env.local
+.env.*.local
+
+# Next.js
+.next/
+out/
+
+# Build / Production
+/build
+dist/
+
+# Backend - Go executable dosyaları
+backend/workshop-backend
+backend/*.exe
+backend/main
+
+# IDE / OS
+.DS_Store
+.idea/
+*.swp
+*.swo
+*~
+
+# Loglar
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Vercel
+.vercel
+
+# TypeScript
+*.tsbuildinfo
